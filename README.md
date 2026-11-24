@@ -10,10 +10,10 @@
 
 | 指标 | 数量 |
 |------|------|
-| 收录项目总数 | 37 |
+| 收录项目总数 | 38 |
 | 覆盖领域分类 | 12 |
-| 覆盖用途分类 | 18 |
-| 最后更新 | 2026-11-23 |
+| 覆盖用途分类 | 19 |
+| 最后更新 | 2026-11-24 |
 
 ---
 
@@ -58,6 +58,7 @@
 | 35 | 2026-11-12 | awesome-free-llm-api | [peter123023/awesome-free-llm-api](https://github.com/peter123023/awesome-free-llm-api) | Markdown（中文文档） | AI大模型 | 技术资源导航 | 中文的免费大模型 API 导航：按「模型 → 哪里有免费额度」反查（DeepSeek/GLM/Qwen/海外），并把官方免费层、聚合网关、限时免费、小型网关（标注谨慎）分开列，还会写清「额度不可提现」「key 6 个月有效期」这类坑。⭐ 221 |
 | 36 | 2026-11-17 | Next Terminal | [next-terminal/next-terminal](https://github.com/next-terminal/next-terminal) | TypeScript/React（前端开源）+ Go（后端 v2.0 起闭源） | 运维监控 | 堡垒机与远程运维审计 | ⭐5680 · HTML5 堡垒机与会话审计，浏览器直连 RDP/SSH/VNC/Telnet/HTTP 并全程录像；⚠️ 仓库自 v2.0.0 起仅前端开源，Go 后端需用官方发行版 |
 | 37 | 2026-11-23 | Mister Download Manager | [anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager) | Rust、egui | 桌面客户端、网络工具 | 下载加速与多协议抓取 | ⭐16845 · GPL-3.0 的纯 Rust 下载管理器，分段多线程下载 + BitTorrent + yt-dlp/gallery-dl 视频抓取 + 浏览器扩展，跨 Win/Linux/macOS（含 ARM64），开源替代 IDM |
+| 38 | 2026-11-24 | CLIProxyAPI | [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | Go、Docker | AI大模型、网络工具 | CLI 订阅转 API 网关 | ⭐59370 · MIT，把 Kimi/Codex/Claude Code/Grok/Antigravity/Devin 等 CLI 账号（OAuth 或 API key）包装成 OpenAI/Gemini/Claude/Codex 兼容 API，多账号池化轮转，让 coding 订阅变成标准接口 |
 
 ---
 
@@ -96,10 +97,17 @@
 - #移动端Agent运行与遥控
 - #堡垒机与远程运维审计
 - #下载加速与多协议抓取
+- #CLI 订阅转 API 网关
 
 ## 🔧 按用途分类
 
 > 按使用场景检索；完整分析见 [docs/](docs/)
+
+### 🔀 CLI 订阅转 API 网关
+- [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)：⭐59370 · MIT 的 Go 网关，把 Kimi / OpenAI Codex / Claude Code / Grok / Antigravity / Meta Muse / Devin 的 **CLI 账号**（OAuth 登录或 API key）包装成 **OpenAI / Gemini / Claude / Codex 兼容 API**，支持多账号池化轮转、流式与 WebSocket、function calling；配 `config.yaml` 起服务即可，也可 Docker 部署。解决了「订阅额度只能在官方 CLI 里用」的问题，代价是把个人订阅凭证放进服务端，多用户共享存在合规与账号风险
+  - 收录时间：2026-11-24
+  - 所属领域：AI大模型、网络工具
+  - 技术栈：Go、Docker
 
 ### ⬇️ 下载加速与多协议抓取
 - [Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager)：⭐16845 · GPL-3.0 的纯 Rust 下载管理器（egui 界面），分段多线程加速、BitTorrent（magnet/.torrent/做种）、yt-dlp 与 gallery-dl 视频与图集抓取、m3u8、Real-Debrid 等网盘解析，配 Firefox/Chrome 扩展；跨 Windows（x64/ARM64/32 位）、Linux（x86-64/ARM64）、macOS
