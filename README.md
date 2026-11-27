@@ -10,10 +10,10 @@
 
 | 指标 | 数量 |
 |------|------|
-| 收录项目总数 | 38 |
+| 收录项目总数 | 39 |
 | 覆盖领域分类 | 12 |
 | 覆盖用途分类 | 19 |
-| 最后更新 | 2026-11-24 |
+| 最后更新 | 2026-11-27 |
 
 ---
 
@@ -59,6 +59,7 @@
 | 36 | 2026-11-17 | Next Terminal | [next-terminal/next-terminal](https://github.com/next-terminal/next-terminal) | TypeScript/React（前端开源）+ Go（后端 v2.0 起闭源） | 运维监控 | 堡垒机与远程运维审计 | ⭐5680 · HTML5 堡垒机与会话审计，浏览器直连 RDP/SSH/VNC/Telnet/HTTP 并全程录像；⚠️ 仓库自 v2.0.0 起仅前端开源，Go 后端需用官方发行版 |
 | 37 | 2026-11-23 | Mister Download Manager | [anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager) | Rust、egui | 桌面客户端、网络工具 | 下载加速与多协议抓取 | ⭐16845 · GPL-3.0 的纯 Rust 下载管理器，分段多线程下载 + BitTorrent + yt-dlp/gallery-dl 视频抓取 + 浏览器扩展，跨 Win/Linux/macOS（含 ARM64），开源替代 IDM |
 | 38 | 2026-11-24 | CLIProxyAPI | [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | Go、Docker | AI大模型、网络工具 | CLI 订阅转 API 网关 | ⭐59370 · MIT，把 Kimi/Codex/Claude Code/Grok/Antigravity/Devin 等 CLI 账号（OAuth 或 API key）包装成 OpenAI/Gemini/Claude/Codex 兼容 API，多账号池化轮转，让 coding 订阅变成标准接口 |
+| 39 | 2026-11-27 | graphify | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Python、TypeScript | 代码开发工具、知识库管理 | 代码理解与智能检索 | ⭐153884 · Apache-2.0，把代码库（含文档/PDF/图片）用 tree-sitter AST 本地解析成可查询知识图谱，/graphify 供 Claude Code、Cursor、Codex 等 20+ 助手使用；每条边标注 EXTRACTED/INFERRED，不用向量库、建图零 LLM 成本 |
 
 ---
 
@@ -179,13 +180,14 @@
   - 所属领域：AI大模型、代码开发工具
   - 技术栈：TypeScript、JavaScript
 
-### 📌 代码理解与智能检索（3）
+### 📌 代码理解与智能检索（4）
 
 | 项目 | 一句话定位 | 详情 |
 |---|---|---|
 | [codegraph](https://github.com/colbymchenry/codegraph) | 符号+调用边+影响半径，30+ 语言含 C++ | [docs](docs/codegraph_2026-09-25.md) |
 | [AOCI-CODE](https://github.com/aoci-spec/aoci-code) | F/R/A/S 四段式语义索引，纯文本可回滚 | [docs](docs/AOCI-CODE_2026-09-25.md) |
 | [rea](https://github.com/morluto/rea) | Agent逆向工程工具箱：MCP调用 inspect 目标返回带证据发现，覆盖二进制/APK/Electron/固件/抓包 | [docs](docs/rea_2026-10-13.md) |
+| [graphify](https://github.com/Graphify-Labs/graphify) | ⭐153884 · Apache-2.0，把代码库（含文档/PDF/图片）用 tree-sitter AST 本地解析成可查询知识图谱，/graphify 供 Claude Code、Cursor、Codex 等 20+ 助手使用；每条边标注 EXTRACTED/INFERRED，不用向量库、建图零 LLM 成本 | [docs](docs/graphify_2026-11-27.md) |
 
 ### 📐 架构与流程可视化（3）
 
