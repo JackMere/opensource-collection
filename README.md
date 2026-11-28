@@ -10,10 +10,10 @@
 
 | 指标 | 数量 |
 |------|------|
-| 收录项目总数 | 39 |
+| 收录项目总数 | 42 |
 | 覆盖领域分类 | 12 |
-| 覆盖用途分类 | 19 |
-| 最后更新 | 2026-11-27 |
+| 覆盖用途分类 | 20 |
+| 最后更新 | 2026-11-28 |
 
 ---
 
@@ -60,6 +60,9 @@
 | 37 | 2026-11-23 | Mister Download Manager | [anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager) | Rust、egui | 桌面客户端、网络工具 | 下载加速与多协议抓取 | ⭐16845 · GPL-3.0 的纯 Rust 下载管理器，分段多线程下载 + BitTorrent + yt-dlp/gallery-dl 视频抓取 + 浏览器扩展，跨 Win/Linux/macOS（含 ARM64），开源替代 IDM |
 | 38 | 2026-11-24 | CLIProxyAPI | [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | Go、Docker | AI大模型、网络工具 | CLI 订阅转 API 网关 | ⭐59370 · MIT，把 Kimi/Codex/Claude Code/Grok/Antigravity/Devin 等 CLI 账号（OAuth 或 API key）包装成 OpenAI/Gemini/Claude/Codex 兼容 API，多账号池化轮转，让 coding 订阅变成标准接口 |
 | 39 | 2026-11-27 | graphify | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Python、TypeScript | 代码开发工具、知识库管理 | 代码理解与智能检索 | ⭐153884 · Apache-2.0，把代码库（含文档/PDF/图片）用 tree-sitter AST 本地解析成可查询知识图谱，/graphify 供 Claude Code、Cursor、Codex 等 20+ 助手使用；每条边标注 EXTRACTED/INFERRED，不用向量库、建图零 LLM 成本 |
+| 40 | 2026-11-28 | THLRedGuo | [never88gone/THLRedGuo](https://github.com/never88gone/THLRedGuo) | Dart(Flutter)、Swift、ArkTS、Kotlin | 移动客户端、桌面客户端 | 影视番剧聚合观看 | ⭐249 · 全平台短剧聚合播放器（糖葫芦Haw），Flutter + tvOS 原生 + 鸿蒙原生三套客户端；内置官方短剧源开箱即用，端侧 JS 引擎解析、无中转服务器，鸿蒙端提供已签名 HAP 可直接安装 |
+| 41 | 2026-11-28 | LibreTV for HarmonyOS | [panhaichen-creator/LibreTV-for-HarmonyOS](https://github.com/panhaichen-creator/LibreTV-for-HarmonyOS) | ArkTS、TypeScript | 移动客户端 | 影视番剧聚合观看 | ⭐92 · LibreTV 的纯血鸿蒙客户端，ArkTS + ArkUI 从零写，播放走系统 AVPlayer 不用 WebView；多源聚合搜索 + 换源播放 + 换源测速，首页豆瓣/Bangumi 双源推荐；走 Apple CMS V10 协议，装完需自备采集源或开自动发现 |
+| 42 | 2026-11-28 | Kazumi | [Predidit/Kazumi](https://github.com/Predidit/Kazumi) | Dart(Flutter)、C++、GLSL | 移动客户端、桌面客户端 | 影视番剧聚合观看 | ⭐44439 · GPL-3.0 的番剧采集与在线观看程序，用最多五行 XPath 选择器自建规则、规则可导入分享（配套 KazumiRules 2706★）；支持 Anime4K 实时超分辨率、弹幕、投屏、一起看、跨设备同步，7 平台含 HarmonyOS 5.0+（分支仓库侧载） |
 
 ---
 
@@ -99,10 +102,19 @@
 - #堡垒机与远程运维审计
 - #下载加速与多协议抓取
 - #CLI 订阅转 API 网关
+- #影视番剧聚合观看
 
 ## 🔧 按用途分类
 
 > 按使用场景检索；完整分析见 [docs/](docs/)
+
+### 🎬 影视番剧聚合观看
+
+| 项目 | 一句话定位 | 详情 |
+|---|---|---|
+| [THLRedGuo](https://github.com/never88gone/THLRedGuo) | 全平台短剧聚合播放器，鸿蒙端签名 HAP 开箱即用 | [docs](docs/THLRedGuo_2026-11-28.md) |
+| [LibreTV for HarmonyOS](https://github.com/panhaichen-creator/LibreTV-for-HarmonyOS) | LibreTV 的纯血鸿蒙客户端，多源聚合 + 换源测速 | [docs](docs/LibreTV-for-HarmonyOS_2026-11-28.md) |
+| [Kazumi](https://github.com/Predidit/Kazumi) | XPath 规则驱动的番剧采集播放器，Anime4K 实时超分 | [docs](docs/Kazumi_2026-11-28.md) |
 
 ### 🔀 CLI 订阅转 API 网关
 - [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)：⭐59370 · MIT 的 Go 网关，把 Kimi / OpenAI Codex / Claude Code / Grok / Antigravity / Meta Muse / Devin 的 **CLI 账号**（OAuth 登录或 API key）包装成 **OpenAI / Gemini / Claude / Codex 兼容 API**，支持多账号池化轮转、流式与 WebSocket、function calling；配 `config.yaml` 起服务即可，也可 Docker 部署。解决了「订阅额度只能在官方 CLI 里用」的问题，代价是把个人订阅凭证放进服务端，多用户共享存在合规与账号风险
