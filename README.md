@@ -10,10 +10,10 @@
 
 | 指标 | 数量 |
 |------|------|
-| 收录项目总数 | 42 |
+| 收录项目总数 | 43 |
 | 覆盖领域分类 | 12 |
-| 覆盖用途分类 | 20 |
-| 最后更新 | 2026-11-28 |
+| 覆盖用途分类 | 21 |
+| 最后更新 | 2026-11-29 |
 
 ---
 
@@ -63,6 +63,7 @@
 | 40 | 2026-11-28 | THLRedGuo | [never88gone/THLRedGuo](https://github.com/never88gone/THLRedGuo) | Dart(Flutter)、Swift、ArkTS、Kotlin | 移动客户端、桌面客户端 | 影视番剧聚合观看 | ⭐249 · 全平台短剧聚合播放器（糖葫芦Haw），Flutter + tvOS 原生 + 鸿蒙原生三套客户端；内置官方短剧源开箱即用，端侧 JS 引擎解析、无中转服务器，鸿蒙端提供已签名 HAP 可直接安装 |
 | 41 | 2026-11-28 | LibreTV for HarmonyOS | [panhaichen-creator/LibreTV-for-HarmonyOS](https://github.com/panhaichen-creator/LibreTV-for-HarmonyOS) | ArkTS、TypeScript | 移动客户端 | 影视番剧聚合观看 | ⭐92 · LibreTV 的纯血鸿蒙客户端，ArkTS + ArkUI 从零写，播放走系统 AVPlayer 不用 WebView；多源聚合搜索 + 换源播放 + 换源测速，首页豆瓣/Bangumi 双源推荐；走 Apple CMS V10 协议，装完需自备采集源或开自动发现 |
 | 42 | 2026-11-28 | Kazumi | [Predidit/Kazumi](https://github.com/Predidit/Kazumi) | Dart(Flutter)、C++、GLSL | 移动客户端、桌面客户端 | 影视番剧聚合观看 | ⭐44439 · GPL-3.0 的番剧采集与在线观看程序，用最多五行 XPath 选择器自建规则、规则可导入分享（配套 KazumiRules 2706★）；支持 Anime4K 实时超分辨率、弹幕、投屏、一起看、跨设备同步，7 平台含 HarmonyOS 5.0+（分支仓库侧载） |
+| 43 | 2026-11-29 | TwinDesk | [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk) | JavaScript（Electron）、Kotlin、Swift、C | 桌面客户端、移动客户端、网络工具 | 多设备协同与键鼠共享 | ⭐5066 · GPL-3.0 的跨平台设备协同工具（Electron + Kotlin + Swift），把 Mac / Windows / Linux / Android / iOS / 浏览器缝成一套键鼠、剪贴板、文件拖拽、窗口投递、扩展屏与手机互联；一个 app 同时替代 Synergy、KDE Connect、Intel Unison 与微软 Phone Link，无账号、无云中继、无需共享网络（蓝牙/Wi-Fi Direct），代价是建仓仅 6 周且 Linux 无 ARM 构建 |
 
 ---
 
@@ -103,10 +104,17 @@
 - #下载加速与多协议抓取
 - #CLI 订阅转 API 网关
 - #影视番剧聚合观看
+- #多设备协同与键鼠共享
 
 ## 🔧 按用途分类
 
 > 按使用场景检索；完整分析见 [docs/](docs/)
+
+### 🔗 多设备协同与键鼠共享
+
+| 项目 | 一句话定位 | 详情 |
+|---|---|---|
+| [TwinDesk](https://github.com/InukaAsith/TwinDesk) | 全平台键鼠共享与手机互联，一个 app 替代 Synergy、KDE Connect、Phone Link | [docs](docs/TwinDesk_2026-11-29.md) |
 
 ### 🎬 影视番剧聚合观看
 
