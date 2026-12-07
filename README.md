@@ -10,10 +10,10 @@
 
 | 指标 | 数量 |
 |------|------|
-| 收录项目总数 | 44 |
+| 收录项目总数 | 45 |
 | 覆盖领域分类 | 12 |
 | 覆盖用途分类 | 22 |
-| 最后更新 | 2026-11-30 |
+| 最后更新 | 2026-12-07 |
 
 ---
 
@@ -65,6 +65,7 @@
 | 42 | 2026-11-28 | Kazumi | [Predidit/Kazumi](https://github.com/Predidit/Kazumi) | Dart(Flutter)、C++、GLSL | 移动客户端、桌面客户端 | 影视番剧聚合观看 | ⭐44439 · GPL-3.0 的番剧采集与在线观看程序，用最多五行 XPath 选择器自建规则、规则可导入分享（配套 KazumiRules 2706★）；支持 Anime4K 实时超分辨率、弹幕、投屏、一起看、跨设备同步，7 平台含 HarmonyOS 5.0+（分支仓库侧载） |
 | 43 | 2026-11-29 | TwinDesk | [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk) | JavaScript（Electron）、Kotlin、Swift、C | 桌面客户端、移动客户端、网络工具 | 多设备协同与键鼠共享 | ⭐5066 · GPL-3.0 的跨平台设备协同工具（Electron + Kotlin + Swift），把 Mac / Windows / Linux / Android / iOS / 浏览器缝成一套键鼠、剪贴板、文件拖拽、窗口投递、扩展屏与手机互联；一个 app 同时替代 Synergy、KDE Connect、Intel Unison 与微软 Phone Link，无账号、无云中继、无需共享网络（蓝牙/Wi-Fi Direct），代价是建仓仅 6 周且 Linux 无 ARM 构建 |
 | 44 | 2026-11-30 | phonebox | [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | .NET 10 / C#、JavaScript、Android | 桌面客户端、移动客户端 | 旧设备复用与触控控制台 | 把闲置安卓手机变成电脑副屏与触控控制台：141 个小组件、30 套模板，显示 CPU/GPU/内存/磁盘/网络、AI 编码会话额度与审批、媒体与系统控制，USB 或 Wi-Fi 连接，无账号无云端。⭐ 9,263 |
+| 45 | 2026-12-07 | plannotator | [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | TypeScript、Swift | 代码开发工具、AI工程实践 | AI研发流程改造 | ⭐16722 · Apache-2.0/MIT 双许可，面向 AI 编码智能体的本地浏览器审阅界面：把计划、diff、HTML 产物在同一界面里批注，再以结构化反馈回传智能体，支持 Claude Code、Codex、Gemini CLI 等 10 个智能体与 Git/GitButler/Jujutsu/Perforce 六种版本控制；引导式审阅把大 diff 按重要性重排，Inbox 让多智能体异步提问、闲时批量处理；发布带 SHA256 + SLSA 来源证明 + CycloneDX SBOM |
 
 ---
 
@@ -245,7 +246,7 @@
 | [2026热门开源UI组件库盘点](https://mp.weixin.qq.com/s/xoIrdVzFuRr1YxmpBDRLKA) | 与本库No.7 taste-skill互补：taste-skill是反模板化禁令，本文是正向选型指南，先选库再约束，配套解决AI生成界面的审美问题 | [docs](docs/ui-component-libs-2026_2026-10-09.md) |
 | [huashu-design](https://github.com/alchaincyf/huashu-design) | Agent 一句话出可交付的网页/App 原型/PPTX/动画/信息图，六选三方向+84 种带样张风格库。 | [docs](docs/huashu-design_2026-10-27.md) |
 
-### 🔄 AI研发流程改造（4）
+### 🔄 AI研发流程改造（5）
 
 | 项目 | 一句话定位 | 详情 |
 |---|---|---|
@@ -253,6 +254,7 @@
 | [superpowers](https://github.com/obra/superpowers) | 15 个自动触发技能固化「澄清→方案→TDD→复审」 | [docs](docs/superpowers_2026-09-19.md) |
 | [OpenCodeReview](https://github.com/alibaba/open-code-review) | 确定性工程 × Agent 混合架构，token 仅通用 Agent 约 1/9 | [docs](docs/OpenCodeReview_2026-09-21.md) |
 | [Matt Pocock Skills](https://github.com/mattpocock/skills) | 38 个可拆改工程技能，grilling 设计树 + CONTEXT.md 共享语言 | [docs](docs/MattPocockSkills_2026-09-24.md) |
+| [plannotator](https://github.com/backnotprop/plannotator) | 本地浏览器审阅界面，批注计划与 diff 后结构化回传智能体 | [docs](docs/plannotator_2026-12-07.md) |
 
 ### 🔍 知识库构建与RAG问答（1）
 
