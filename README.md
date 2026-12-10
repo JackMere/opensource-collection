@@ -10,10 +10,10 @@
 
 | 指标 | 数量 |
 |------|------|
-| 收录项目总数 | 45 |
+| 收录项目总数 | 47 |
 | 覆盖领域分类 | 12 |
-| 覆盖用途分类 | 22 |
-| 最后更新 | 2026-12-07 |
+| 覆盖用途分类 | 24 |
+| 最后更新 | 2026-12-10 |
 
 ---
 
@@ -66,6 +66,8 @@
 | 43 | 2026-11-29 | TwinDesk | [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk) | JavaScript（Electron）、Kotlin、Swift、C | 桌面客户端、移动客户端、网络工具 | 多设备协同与键鼠共享 | ⭐5066 · GPL-3.0 的跨平台设备协同工具（Electron + Kotlin + Swift），把 Mac / Windows / Linux / Android / iOS / 浏览器缝成一套键鼠、剪贴板、文件拖拽、窗口投递、扩展屏与手机互联；一个 app 同时替代 Synergy、KDE Connect、Intel Unison 与微软 Phone Link，无账号、无云中继、无需共享网络（蓝牙/Wi-Fi Direct），代价是建仓仅 6 周且 Linux 无 ARM 构建 |
 | 44 | 2026-11-30 | phonebox | [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | .NET 10 / C#、JavaScript、Android | 桌面客户端、移动客户端 | 旧设备复用与触控控制台 | 把闲置安卓手机变成电脑副屏与触控控制台：141 个小组件、30 套模板，显示 CPU/GPU/内存/磁盘/网络、AI 编码会话额度与审批、媒体与系统控制，USB 或 Wi-Fi 连接，无账号无云端。⭐ 9,263 |
 | 45 | 2026-12-07 | plannotator | [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | TypeScript、Swift | 代码开发工具、AI工程实践 | AI研发流程改造 | ⭐16722 · Apache-2.0/MIT 双许可，面向 AI 编码智能体的本地浏览器审阅界面：把计划、diff、HTML 产物在同一界面里批注，再以结构化反馈回传智能体，支持 Claude Code、Codex、Gemini CLI 等 10 个智能体与 Git/GitButler/Jujutsu/Perforce 六种版本控制；引导式审阅把大 diff 按重要性重排，Inbox 让多智能体异步提问、闲时批量处理；发布带 SHA256 + SLSA 来源证明 + CycloneDX SBOM |
+| 46 | 2026-12-10 | rustyfiles | [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) | Rust（GPUI）、Swift（macOS 层）、HLSL（GPU 着色） | 桌面客户端 | 本地文件浏览与管理 | ⭐5,475 · MIT，用 Rust 从零写的 Windows/macOS 文件管理器。10 万文件文件夹 101ms 打开（资源管理器 1,148ms），自研复制引擎对小文件快 17 倍、自研 RAR 引擎比官方 UnRAR 快 10 倍；标签页、双栏、压缩包当文件夹、空格预览、批量重命名，无账号无遥测。 |
+| 47 | 2026-12-10 | fast-anything | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust、Python、C#、JavaScript、Java | 代码开发工具、AI工程实践 | AI研发流程改造、性能剖析与热点加速 | ⭐7,176 · Apache-2.0/MIT 双协议，不重写整个应用，只把最慢的 5% 热点函数用编码 Agent 移植成 Rust。录制真实调用逐条回放、验证一致后才启用，随时可用环境变量切回原实现；官方样例 Python 模糊去重 4.91s→42ms（116×），覆盖 14 种语言，内置 Claude Code / Codex / MCP / Skill 四种接入。 |
 
 ---
 
@@ -108,10 +110,24 @@
 - #影视番剧聚合观看
 - #多设备协同与键鼠共享
 - #旧设备复用与触控控制台
+- #本地文件浏览与管理
+- #性能剖析与热点加速
 
 ## 🔧 按用途分类
 
 > 按使用场景检索；完整分析见 [docs/](docs/)
+
+### ⚡ 性能剖析与热点加速
+
+| 项目 | 一句话定位 | 详情 |
+|---|---|---|
+| [fast-anything](https://github.com/EL4CTEO/fast-anything) | ⭐7,176 只把最慢 5% 热点函数 Rust 化，回放验证后可一键回退 | [docs](docs/fast-anything_2026-12-10.md) |
+
+### 🗂️ 本地文件浏览与管理
+
+| 项目 | 一句话定位 | 详情 |
+|---|---|---|
+| [rustyfiles](https://github.com/gelenmedya/rustyfiles) | ⭐5,475 MIT，Rust 文件管理器，10 万文件 101ms，比资源管理器快 11 倍 | [docs](docs/rustyfiles_2026-12-10.md) |
 
 ### 🎛️ 旧设备复用与触控控制台
 
@@ -246,7 +262,7 @@
 | [2026热门开源UI组件库盘点](https://mp.weixin.qq.com/s/xoIrdVzFuRr1YxmpBDRLKA) | 与本库No.7 taste-skill互补：taste-skill是反模板化禁令，本文是正向选型指南，先选库再约束，配套解决AI生成界面的审美问题 | [docs](docs/ui-component-libs-2026_2026-10-09.md) |
 | [huashu-design](https://github.com/alchaincyf/huashu-design) | Agent 一句话出可交付的网页/App 原型/PPTX/动画/信息图，六选三方向+84 种带样张风格库。 | [docs](docs/huashu-design_2026-10-27.md) |
 
-### 🔄 AI研发流程改造（5）
+### 🔄 AI研发流程改造（6）
 
 | 项目 | 一句话定位 | 详情 |
 |---|---|---|
@@ -255,6 +271,7 @@
 | [OpenCodeReview](https://github.com/alibaba/open-code-review) | 确定性工程 × Agent 混合架构，token 仅通用 Agent 约 1/9 | [docs](docs/OpenCodeReview_2026-09-21.md) |
 | [Matt Pocock Skills](https://github.com/mattpocock/skills) | 38 个可拆改工程技能，grilling 设计树 + CONTEXT.md 共享语言 | [docs](docs/MattPocockSkills_2026-09-24.md) |
 | [plannotator](https://github.com/backnotprop/plannotator) | 本地浏览器审阅界面，批注计划与 diff 后结构化回传智能体 | [docs](docs/plannotator_2026-12-07.md) |
+| [fast-anything](https://github.com/EL4CTEO/fast-anything) | ⭐7,176 只把最慢 5% 热点函数 Rust 化，回放验证后可一键回退 | [docs](docs/fast-anything_2026-12-10.md) |
 
 ### 🔍 知识库构建与RAG问答（1）
 
