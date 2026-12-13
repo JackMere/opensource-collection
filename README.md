@@ -10,10 +10,10 @@
 
 | 指标 | 数量 |
 |------|------|
-| 收录项目总数 | 47 |
-| 覆盖领域分类 | 12 |
-| 覆盖用途分类 | 24 |
-| 最后更新 | 2026-12-10 |
+| 收录项目总数 | 48 |
+| 覆盖领域分类 | 13 |
+| 覆盖用途分类 | 25 |
+| 最后更新 | 2026-12-13 |
 
 ---
 
@@ -68,6 +68,7 @@
 | 45 | 2026-12-07 | plannotator | [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | TypeScript、Swift | 代码开发工具、AI工程实践 | AI研发流程改造 | ⭐16722 · Apache-2.0/MIT 双许可，面向 AI 编码智能体的本地浏览器审阅界面：把计划、diff、HTML 产物在同一界面里批注，再以结构化反馈回传智能体，支持 Claude Code、Codex、Gemini CLI 等 10 个智能体与 Git/GitButler/Jujutsu/Perforce 六种版本控制；引导式审阅把大 diff 按重要性重排，Inbox 让多智能体异步提问、闲时批量处理；发布带 SHA256 + SLSA 来源证明 + CycloneDX SBOM |
 | 46 | 2026-12-10 | rustyfiles | [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) | Rust（GPUI）、Swift（macOS 层）、HLSL（GPU 着色） | 桌面客户端 | 本地文件浏览与管理 | ⭐5,475 · MIT，用 Rust 从零写的 Windows/macOS 文件管理器。10 万文件文件夹 101ms 打开（资源管理器 1,148ms），自研复制引擎对小文件快 17 倍、自研 RAR 引擎比官方 UnRAR 快 10 倍；标签页、双栏、压缩包当文件夹、空格预览、批量重命名，无账号无遥测。 |
 | 47 | 2026-12-10 | fast-anything | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust、Python、C#、JavaScript、Java | 代码开发工具、AI工程实践 | AI研发流程改造、性能剖析与热点加速 | ⭐7,176 · Apache-2.0/MIT 双协议，不重写整个应用，只把最慢的 5% 热点函数用编码 Agent 移植成 Rust。录制真实调用逐条回放、验证一致后才启用，随时可用环境变量切回原实现；官方样例 Python 模糊去重 4.91s→42ms（116×），覆盖 14 种语言，内置 Claude Code / Codex / MCP / Skill 四种接入。 |
+| 48 | 2026-12-13 | ai-money-maker-handbook | [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | Markdown 文档（CSS 仅 150 字节，无可运行代码） | 创业与变现 | 副业变现与独立开发资讯 | ⭐12,515 · Apache-2.0，AI 副业方案合集：517 篇编号式文档，每篇按「需求验证→MVP→流量实操」同一套结构展开。仓库几乎无代码（CSS 仅 150 字节），README 以外链为主，homepage 指向 jobleap4u 引流站。 |
 
 ---
 
@@ -86,6 +87,7 @@
 - #前端设计
 - #数据提取与分析
 - #移动客户端
+- #创业与变现
 
 ### 用途标签
 - #AI工具资费监控
@@ -112,10 +114,17 @@
 - #旧设备复用与触控控制台
 - #本地文件浏览与管理
 - #性能剖析与热点加速
+- #副业变现与独立开发资讯
 
 ## 🔧 按用途分类
 
 > 按使用场景检索；完整分析见 [docs/](docs/)
+
+### 💼 副业变现与独立开发资讯
+
+| 项目 | 一句话定位 | 详情 |
+|---|---|---|
+| [ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | ⭐12,515 517篇AI副业方案合集，模板化写作，README为引流外链 | [docs](docs/ai-money-maker-handbook_2026-12-13.md) |
 
 ### ⚡ 性能剖析与热点加速
 
