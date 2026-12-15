@@ -10,10 +10,10 @@
 
 | 指标 | 数量 |
 |------|------|
-| 收录项目总数 | 49 |
+| 收录项目总数 | 50 |
 | 覆盖领域分类 | 14 |
-| 覆盖用途分类 | 26 |
-| 最后更新 | 2026-12-13 |
+| 覆盖用途分类 | 27 |
+| 最后更新 | 2026-12-15 |
 
 ---
 
@@ -70,6 +70,7 @@
 | 47 | 2026-12-10 | fast-anything | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust、Python、C#、JavaScript、Java | 代码开发工具、AI工程实践 | AI研发流程改造、性能剖析与热点加速 | ⭐7,176 · Apache-2.0/MIT 双协议，不重写整个应用，只把最慢的 5% 热点函数用编码 Agent 移植成 Rust。录制真实调用逐条回放、验证一致后才启用，随时可用环境变量切回原实现；官方样例 Python 模糊去重 4.91s→42ms（116×），覆盖 14 种语言，内置 Claude Code / Codex / MCP / Skill 四种接入。 |
 | 48 | 2026-12-13 | ai-money-maker-handbook | [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | Markdown 文档（CSS 仅 150 字节，无可运行代码） | 创业与变现 | 副业变现与独立开发资讯 | ⭐12,515 · Apache-2.0，AI 副业方案合集：517 篇编号式文档，每篇按「需求验证→MVP→流量实操」同一套结构展开。仓库几乎无代码（CSS 仅 150 字节），README 以外链为主，homepage 指向 jobleap4u 引流站。 |
 | 49 | 2026-12-13 | freebie-radar | [ZiChuanLan/freebie-radar](https://github.com/ZiChuanLan/freebie-radar) | TypeScript、Flutter(Dart，Android 客户端)、Python(脚本)、Docker | 信息聚合与监控 | 福利好价与开源资讯聚合 | ⭐5,535 · MIT，自托管信息聚合雷达：116 个内置源（LINUX DO / V2EX / NGA / Epic / Steam / Reddit，默认启用 67 个）定时采集，经「屏蔽词初筛 → AI 语义定级 → 证据校验」三层治理按 6 大形态分流，Telegram 多路由推送。node:24-alpine + 内置 SQLite，常驻 < 100 MB，一条 docker run 起站。 |
+| 50 | 2026-12-15 | Argus | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | Rust（GPUI Kit）、TypeScript、C++ | 桌面客户端、运维监控 | 本机进程与性能监控 | ⭐20,572 · AGPL-3.0，Rust + GPUI Kit 的 Windows 任务管理器替代品：页面切换 28-52 ms（系统 127-871 ms）、冷启动 739 ms（系统 2970 ms），资源历史保留 30 天可回溯当时最忙进程，含 CPU 温度/功耗/磁盘 SMART。支持 Win10 22H2 及以上，安装版仅 9.6 MB。 |
 
 ---
 
@@ -118,10 +119,17 @@
 - #性能剖析与热点加速
 - #副业变现与独立开发资讯
 - #福利好价与开源资讯聚合
+- #本机进程与性能监控
 
 ## 🔧 按用途分类
 
 > 按使用场景检索；完整分析见 [docs/](docs/)
+
+### 📊 本机进程与性能监控
+
+| 项目 | 一句话定位 | 详情 |
+|---|---|---|
+| [Argus](https://github.com/Ray-lea/Argus) | ⭐20,572 AGPL-3.0，Rust 任务管理器，冷启动 739ms，Win10 22H2+ 可用 | [docs](docs/Argus_2026-12-15.md) |
 
 ### 📡 福利好价与开源资讯聚合
 
