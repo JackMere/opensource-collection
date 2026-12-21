@@ -10,10 +10,10 @@
 
 | 指标 | 数量 |
 |------|------|
-| 收录项目总数 | 50 |
+| 收录项目总数 | 51 |
 | 覆盖领域分类 | 14 |
-| 覆盖用途分类 | 27 |
-| 最后更新 | 2026-12-15 |
+| 覆盖用途分类 | 28 |
+| 最后更新 | 2026-12-21 |
 
 ---
 
@@ -71,6 +71,7 @@
 | 48 | 2026-12-13 | ai-money-maker-handbook | [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | Markdown 文档（CSS 仅 150 字节，无可运行代码） | 创业与变现 | 副业变现与独立开发资讯 | ⭐12,515 · Apache-2.0，AI 副业方案合集：517 篇编号式文档，每篇按「需求验证→MVP→流量实操」同一套结构展开。仓库几乎无代码（CSS 仅 150 字节），README 以外链为主，homepage 指向 jobleap4u 引流站。 |
 | 49 | 2026-12-13 | freebie-radar | [ZiChuanLan/freebie-radar](https://github.com/ZiChuanLan/freebie-radar) | TypeScript、Flutter(Dart，Android 客户端)、Python(脚本)、Docker | 信息聚合与监控 | 福利好价与开源资讯聚合 | ⭐5,535 · MIT，自托管信息聚合雷达：116 个内置源（LINUX DO / V2EX / NGA / Epic / Steam / Reddit，默认启用 67 个）定时采集，经「屏蔽词初筛 → AI 语义定级 → 证据校验」三层治理按 6 大形态分流，Telegram 多路由推送。node:24-alpine + 内置 SQLite，常驻 < 100 MB，一条 docker run 起站。 |
 | 50 | 2026-12-15 | Argus | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | Rust（GPUI Kit）、TypeScript、C++ | 桌面客户端、运维监控 | 本机进程与性能监控 | ⭐20,572 · AGPL-3.0，Rust + GPUI Kit 的 Windows 任务管理器替代品：页面切换 28-52 ms（系统 127-871 ms）、冷启动 739 ms（系统 2970 ms），资源历史保留 30 天可回溯当时最忙进程，含 CPU 温度/功耗/磁盘 SMART。支持 Win10 22H2 及以上，安装版仅 9.6 MB。 |
+| 51 | 2026-12-21 | pixelfx | [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | JavaScript、CSS、HTML | 代码开发工具、AI大模型 | 游戏特效与像素美术 | 244 个像素风游戏特效，每个都是独立 JS 文件而非图片素材：火焰/爆炸/魔法/天气/UI 等 21 类，支持调色板替换与 Sprite Sheet 导出（⭐13,471 / MIT）。附带 Claude Code skill，让 Agent 按「起草→渲染→看图→修正」的像素美术师流程生成新特效。 |
 
 ---
 
@@ -120,10 +121,17 @@
 - #副业变现与独立开发资讯
 - #福利好价与开源资讯聚合
 - #本机进程与性能监控
+- #游戏特效与像素美术
 
 ## 🔧 按用途分类
 
 > 按使用场景检索；完整分析见 [docs/](docs/)
+
+### 🎮 游戏特效与像素美术
+
+| 项目 | 一句话定位 | 详情 |
+|---|---|---|
+| [pixelfx](https://github.com/patch-gg/pixelfx) | 244 个代码生成的像素游戏特效，可调色、可导 Sprite Sheet，附 Claude Code skill 造新特效。 | [docs](docs/pixelfx_2026-12-21.md) |
 
 ### 📊 本机进程与性能监控
 
