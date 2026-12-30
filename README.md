@@ -10,10 +10,10 @@
 
 | 指标 | 数量 |
 |------|------|
-| 收录项目总数 | 51 |
+| 收录项目总数 | 52 |
 | 覆盖领域分类 | 14 |
-| 覆盖用途分类 | 28 |
-| 最后更新 | 2026-12-21 |
+| 覆盖用途分类 | 29 |
+| 最后更新 | 2026-12-30 |
 
 ---
 
@@ -72,6 +72,7 @@
 | 49 | 2026-12-13 | freebie-radar | [ZiChuanLan/freebie-radar](https://github.com/ZiChuanLan/freebie-radar) | TypeScript、Flutter(Dart，Android 客户端)、Python(脚本)、Docker | 信息聚合与监控 | 福利好价与开源资讯聚合 | ⭐5,535 · MIT，自托管信息聚合雷达：116 个内置源（LINUX DO / V2EX / NGA / Epic / Steam / Reddit，默认启用 67 个）定时采集，经「屏蔽词初筛 → AI 语义定级 → 证据校验」三层治理按 6 大形态分流，Telegram 多路由推送。node:24-alpine + 内置 SQLite，常驻 < 100 MB，一条 docker run 起站。 |
 | 50 | 2026-12-15 | Argus | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | Rust（GPUI Kit）、TypeScript、C++ | 桌面客户端、运维监控 | 本机进程与性能监控 | ⭐20,572 · AGPL-3.0，Rust + GPUI Kit 的 Windows 任务管理器替代品：页面切换 28-52 ms（系统 127-871 ms）、冷启动 739 ms（系统 2970 ms），资源历史保留 30 天可回溯当时最忙进程，含 CPU 温度/功耗/磁盘 SMART。支持 Win10 22H2 及以上，安装版仅 9.6 MB。 |
 | 51 | 2026-12-21 | pixelfx | [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | JavaScript、CSS、HTML | 代码开发工具、AI大模型 | 游戏特效与像素美术 | 244 个像素风游戏特效，每个都是独立 JS 文件而非图片素材：火焰/爆炸/魔法/天气/UI 等 21 类，支持调色板替换与 Sprite Sheet 导出（⭐13,471 / MIT）。附带 Claude Code skill，让 Agent 按「起草→渲染→看图→修正」的像素美术师流程生成新特效。 |
+| 52 | 2026-12-30 | generative-ai-for-beginners | [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | Jupyter Notebook、Python、TypeScript | AI大模型、AI工程实践 | AI开发入门与教学 | 微软官方 21 课生成式 AI 应用开发课程：从 LLM 原理、提示工程讲到 RAG、Agent、微调与模型选型，每课配讲义+视频+可运行 Python/TypeScript 代码，并附简体中文翻译（⭐126,236 / MIT）。 |
 
 ---
 
@@ -122,10 +123,17 @@
 - #福利好价与开源资讯聚合
 - #本机进程与性能监控
 - #游戏特效与像素美术
+- #AI开发入门与教学
 
 ## 🔧 按用途分类
 
 > 按使用场景检索；完整分析见 [docs/](docs/)
+
+### 🎓 AI开发入门与教学
+
+| 项目 | 一句话定位 | 详情 |
+|---|---|---|
+| [generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | 微软官方 21 课生成式 AI 开发课程，含中文翻译与可跑代码。 | [docs](docs/generative-ai-for-beginners_2026-12-30.md) |
 
 ### 🎮 游戏特效与像素美术
 
