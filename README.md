@@ -10,10 +10,10 @@
 
 | 指标 | 数量 |
 |------|------|
-| 收录项目总数 | 52 |
+| 收录项目总数 | 53 |
 | 覆盖领域分类 | 14 |
 | 覆盖用途分类 | 29 |
-| 最后更新 | 2026-12-30 |
+| 最后更新 | 2027-01-01 |
 
 ---
 
@@ -73,6 +73,7 @@
 | 50 | 2026-12-15 | Argus | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | Rust（GPUI Kit）、TypeScript、C++ | 桌面客户端、运维监控 | 本机进程与性能监控 | ⭐20,572 · AGPL-3.0，Rust + GPUI Kit 的 Windows 任务管理器替代品：页面切换 28-52 ms（系统 127-871 ms）、冷启动 739 ms（系统 2970 ms），资源历史保留 30 天可回溯当时最忙进程，含 CPU 温度/功耗/磁盘 SMART。支持 Win10 22H2 及以上，安装版仅 9.6 MB。 |
 | 51 | 2026-12-21 | pixelfx | [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | JavaScript、CSS、HTML | 代码开发工具、AI大模型 | 游戏特效与像素美术 | 244 个像素风游戏特效，每个都是独立 JS 文件而非图片素材：火焰/爆炸/魔法/天气/UI 等 21 类，支持调色板替换与 Sprite Sheet 导出（⭐13,471 / MIT）。附带 Claude Code skill，让 Agent 按「起草→渲染→看图→修正」的像素美术师流程生成新特效。 |
 | 52 | 2026-12-30 | generative-ai-for-beginners | [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | Jupyter Notebook、Python、TypeScript | AI大模型、AI工程实践 | AI开发入门与教学 | 微软官方 21 课生成式 AI 应用开发课程：从 LLM 原理、提示工程讲到 RAG、Agent、微调与模型选型，每课配讲义+视频+可运行 Python/TypeScript 代码，并附简体中文翻译（⭐126,236 / MIT）。 |
+| 53 | 2027-01-01 | dawnui | [csuyincs-creator/dawnui](https://github.com/csuyincs-creator/dawnui) | HTML、CSS、JavaScript、Node.js | 前端设计 | 前端界面生成提质 | 495 个可交互 UI 组件的展示与导出站，另含 9 个应用界面与 2 个创意品牌站；每个组件可导出为自包含单文件 HTML 直接运行，并提供 MCP 服务与 Skill 脚本供智能体检索导出（⭐731 / MIT）。 |
 
 ---
 
@@ -296,13 +297,14 @@
 |---|---|---|
 | [Dayflow](https://github.com/JerryZLiu/Dayflow) | 10 秒采帧批压缩交 AI 还原时间线，支持离线 | [docs](docs/Dayflow_2026-09-17.md) |
 
-### 🎨 前端界面生成提质（3）
+### 🎨 前端界面生成提质（4）
 
 | 项目 | 一句话定位 | 详情 |
 |---|---|---|
 | [taste-skill](https://github.com/Leonxlnx/taste-skill) | 三旋钮配置 + 156 条 AI 味禁令 + 机械可验前置检查 | [docs](docs/taste-skill_2026-09-17.md) |
 | [2026热门开源UI组件库盘点](https://mp.weixin.qq.com/s/xoIrdVzFuRr1YxmpBDRLKA) | 与本库No.7 taste-skill互补：taste-skill是反模板化禁令，本文是正向选型指南，先选库再约束，配套解决AI生成界面的审美问题 | [docs](docs/ui-component-libs-2026_2026-10-09.md) |
 | [huashu-design](https://github.com/alchaincyf/huashu-design) | Agent 一句话出可交付的网页/App 原型/PPTX/动画/信息图，六选三方向+84 种带样张风格库。 | [docs](docs/huashu-design_2026-10-27.md) |
+| [dawnui](https://github.com/csuyincs-creator/dawnui) | 495 个可交互组件，导出即单文件 HTML，带 MCP 与 Skill。 | — |
 
 ### 🔄 AI研发流程改造（6）
 
